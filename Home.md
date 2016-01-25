@@ -1,0 +1,3 @@
+Welcome to the creWGS wiki! I'll keep notes and small scripts pertaining to the CRE (mainly _Enterobacter_ and _Kleb_) outbreak project.
+
+[SNP Diff Figure](https://github.com/christianparobek/creWGS/wiki/snpDiff) - Notes on how to create a SNP-difference figure... like "Jon's figure" from the _Acineto_ project.
