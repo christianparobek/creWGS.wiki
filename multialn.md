@@ -3,8 +3,9 @@ We want to investigate the contigs (presumably plasmids or plasmid chunks) that 
 First, want to make sure all are in the same orientation. So downloaded `aliview` on my laptop... it's great! Reverse complemented the contigs, because most of them are in the RC orientation relative to interesting genes that they bear. 
 
 ```
-#Removed gaps
-`sed -i 's/-//g' multifasta_for_mega_CRE_HK.fas`
+# Reverse complemented in Aliview
+# Removed gaps
+`sed -i 's/-//g' multifasta_for_mega_CRE_HK_RC.fas`
 
 # Then split the file 
 `csplit -z multifasta_no_gaps.fas '/>/' '{*}'`
