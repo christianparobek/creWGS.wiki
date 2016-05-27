@@ -4,7 +4,7 @@ First, want to make sure all are in the same orientation. So downloaded `aliview
 
 ```
 #Removed gaps
-`sed 's/-//g' multifasta_for_mega_CRE_HK.fas > multifasta_no_gaps.fas`
+`sed -i 's/-//g' multifasta_for_mega_CRE_HK.fas`
 
 # Then split the file 
 `csplit -z multifasta_no_gaps.fas '/>/' '{*}'`
