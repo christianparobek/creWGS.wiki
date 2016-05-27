@@ -10,9 +10,10 @@ aliview multifasta_for_mega_CRE_HK.fas
 sed -i 's/-//g' multifasta_for_mega_CRE_HK_RC.fasta
 
 # Then split the file 
-csplit -z multifasta_no_gaps.fas '/>/' '{*}'
+csplit -z multifasta_for_mega_CRE_HK_RC.fasta '/>/' '{*}'
 
-
+# Then rename the files to human-readable names
+# Use the fasta header as the name
 for file in `ls | grep xx`
 do
 mv "$file" "$(head -1 "$file" | sed 's/>//')"
