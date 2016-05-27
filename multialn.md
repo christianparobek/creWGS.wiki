@@ -7,5 +7,15 @@ First, want to make sure all are in the same orientation. So downloaded `aliview
 `sed 's/-//g' multifasta_for_mega_CRE_HK.fas > multifasta_no_gaps.fas`
 
 # Then split the file 
-`csplit -z multifasta_no_gaps.fas '/>/' '{*}'`.
+`csplit -z multifasta_no_gaps.fas '/>/' '{*}'`
+
+
+for file in `ls | grep xx`
+do
+mv "$file" "$(head -1 "$file" | sed 's/>//')"
+done
+
+
 ```
+
+
