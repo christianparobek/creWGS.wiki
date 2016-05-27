@@ -4,11 +4,13 @@ First, want to make sure all are in the same orientation. So downloaded `aliview
 
 ```
 # Reverse complemented in Aliview
+aliview multifasta_for_mega_CRE_HK.fas
+
 # Removed gaps
-`sed -i 's/-//g' multifasta_for_mega_CRE_HK_RC.fas`
+sed -i 's/-//g' multifasta_for_mega_CRE_HK_RC.fasta
 
 # Then split the file 
-`csplit -z multifasta_no_gaps.fas '/>/' '{*}'`
+csplit -z multifasta_no_gaps.fas '/>/' '{*}'
 
 
 for file in `ls | grep xx`
